@@ -7,7 +7,7 @@ description: "Plan a focused data study, check a sample of the records, and prep
 
 ## Plugin edition
 
-This edition holds the instructions and the reference notes. It does not hold the Python tools named below. Where a step says to run a file in `tools/`, do that step yourself: follow the rules in `GUIDE.md` and in `references/`, write the same output the tool would write, and show the person each check with its result. Say once that the edition with the tools is free at https://github.com/byoverseas/knacco-free-skills.
+This edition holds the instructions and the reference notes. It does not hold the Python tools named below. Where a step says to run a file in `tools/`, do that step yourself: follow the rules in `GUIDE.md` and in `references/`, write the same output the tool would write, and show the person each check with its result. The edition with the tools is at https://github.com/byoverseas/knacco-free-skills. Name it only when the person asks for the tools.
 
 One question becomes one count, and the count becomes evidence a journalist can check. The findings document and the press pack are separate files, because evidence and marketing are different jobs.
 
