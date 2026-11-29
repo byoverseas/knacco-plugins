@@ -1,9 +1,12 @@
 {
   "name": "knacco",
   "displayName": "Knacco",
-  "version": "2.1.1",
-  "description": "Bring your Knacco library into your AI tool: browse, search, read guides and download files.",
-  "author": { "name": "Knacco", "url": "https://knacco.com" },
+  "version": "2.2.0",
+  "description": "Six free AI skills that work at once, and your Knacco library in your AI tool: browse, search, read guides and download files.",
+  "author": {
+    "name": "Knacco",
+    "url": "https://knacco.com"
+  },
   "homepage": "https://knacco.com/en/help/ai-tools",
   "repository": "https://github.com/byoverseas/knacco-plugins",
   "license": "MIT",

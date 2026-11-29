@@ -14,19 +14,54 @@
   <br>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.knacco/knacco"><img src="https://img.shields.io/badge/MCP_Registry-com.knacco%2Fknacco-FEA1CD?style=for-the-badge&labelColor=191b29&logo=modelcontextprotocol&logoColor=FEA1CD" alt="Official MCP Registry: com.knacco/knacco"></a>
   <a href="#your-connection"><img src="https://img.shields.io/badge/Sign--in-OAuth-68cee8?style=for-the-badge&labelColor=191b29" alt="Sign-in: OAuth"></a>
-  <a href="claude/.claude-plugin/plugin.json"><img src="https://img.shields.io/badge/Version-2.1.1-68cee8?style=for-the-badge&labelColor=191b29" alt="Version 2.1.1"></a>
+  <a href="claude/.claude-plugin/plugin.json"><img src="https://img.shields.io/badge/Version-2.2.0-68cee8?style=for-the-badge&labelColor=191b29" alt="Version 2.2.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-FECE00?style=for-the-badge&labelColor=191b29" alt="Licence: MIT"></a>
 </p>
 
 # Knacco plugin
 
-Bring your Knacco library into your AI tools. Connect once. Then search what you own, open a product’s guide and get your files without leaving the conversation.
+Six free AI skills that work the moment the plugin is installed, with no account. Then bring your Knacco library into your AI tools: search what you own, open a product’s guide and get your files without leaving the conversation.
+
+## Start in Claude Code
+
+```text
+/plugin marketplace add byoverseas/knacco-plugins
+/plugin install knacco@knacco-plugins
+/knacco:start
+```
+
+`/knacco:start` lists the six skills and starts the one that fits your job. Or ask for one by name:
+
+```text
+Use kit-image-video-prompt-pack.
+The product is a stoneware mug on an
+oak bench, lit by a north window.
+Write a still prompt and a motion
+prompt, then check the pair.
+```
+
+## The six free skills
+
+| Skill | What it does |
+| --- | --- |
+| **[Brand Guide Builder](claude/skills/kit-brand-guide-builder)** | Turn existing brand assets into reusable rules, separate recorded facts from inferred choices, and check proposed documents against the brand specification. |
+| **[Product Photo & Video Prompts](claude/skills/kit-image-video-prompt-pack)** | Write matching image and motion prompts from one product brief, then check the product details before generating the media. |
+| **[Prompt Writing Guide](claude/skills/kit-prompt-writing-system)** | Build reusable prompts with clear facts, tasks and output examples, then identify missing or weak parts with local checks. |
+| **[Lead Magnet Planner](claude/skills/kit-lead-magnet-builder)** | Rank free-offer ideas for your audience and paid offer, then prepare a build specification with clear inputs, outputs and success measures. |
+| **[Data Research & Press Kit](claude/skills/kit-data-study-press-pack)** | Plan a focused data study, check a sample of the records, and prepare findings and press materials with a documented method. |
+| **[AI Project Memory](claude/skills/kit-agent-memory-system)** | Organize workspace, project and campaign decisions in readable memory files, then check for stale information, conflicting records and missing details. |
+
+The skills need no Knacco account and no sign-in. The included tools need Python 3.9 or newer. For Codex, Antigravity and other tools, the same six skills are in [knacco-free-skills](https://github.com/byoverseas/knacco-free-skills). More free products: [knacco.com/en/free](https://knacco.com/en/free)
+
+## Your Knacco library
+
+The connector brings the products you own into your tool. It needs a Knacco account.
 
 <p align="center">
   <img src="./assets/readme/how-it-works.png" width="100%" alt="Add Knacco to your tool. Sign in and approve. Ask for what you need.">
 </p>
 
-## Connect
+### Connect
 
 Server URL:
 
@@ -41,12 +76,7 @@ https://knacco.com/api/v1/agent/mcp
 claude mcp add --transport http knacco https://knacco.com/api/v1/agent/mcp
 ```
 
-Or install the plugin from this repository:
-
-```text
-/plugin marketplace add byoverseas/knacco-plugins
-/plugin install knacco@knacco-plugins
-```
+The plugin above already includes this connection.
 </details>
 
 <details>
@@ -114,7 +144,7 @@ Add to `~/.gemini/config/mcp_config.json`:
 
 Full guide: [knacco.com/en/help/ai-tools](https://knacco.com/en/help/ai-tools)
 
-## Ask for what you need
+### Ask for what you need
 
 ```text
 What is in my Knacco library?
@@ -122,7 +152,7 @@ What is in my Knacco library?
 
 A connected tool can list your library, search it, read a product’s guide and get a download link for its files that works for 30 seconds. It cannot buy anything, see payment details or change your account.
 
-## Your connection
+### Your connection
 
 - You choose how long it lasts when you approve it: 30, 60 or 90 days, or no expiry.
 - Disconnect at any time: Account → Billing and security → Connected AI tools → Revoke.
@@ -133,13 +163,13 @@ A connected tool can list your library, search it, read a product’s guide and 
 
 | Folder | Tool |
 | --- | --- |
-| `claude/` | Claude Code plugin |
+| `claude/` | Claude Code plugin: the connector, the six skills (`claude/skills/`) and the start command |
 | `cursor/` | Cursor plugin |
 | `antigravity/` | Antigravity plugin |
 | `.claude-plugin/marketplace.json` | Claude Code marketplace |
 | `.cursor-plugin/marketplace.json` | Cursor marketplace |
 
-Every plugin connects to the same server. None contains a secret.
+Every plugin connects to the same server. None contains a secret. The six skills are in the Claude Code plugin.
 
 ## Licence
 
