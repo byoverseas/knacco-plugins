@@ -55,7 +55,7 @@ The skills need no Knacco account and no sign-in. The plugin holds the instructi
 
 ## Your Knacco library
 
-The connector brings the products you own into your tool. It needs a Knacco account.
+The connector brings your Knacco library into your tool, and finds free products to add to it. It needs a Knacco account.
 
 <p align="center">
   <img src="./assets/readme/how-it-works.png" width="100%" alt="Add Knacco to your tool. Sign in and approve. Ask for what you need.">
@@ -150,7 +150,11 @@ Full guide: [knacco.com/en/help/ai-tools](https://knacco.com/en/help/ai-tools)
 What is in my Knacco library?
 ```
 
-A connected tool can list your library, search it, read a product’s guide and get a download link for its files that works for 30 seconds. It cannot buy anything, see payment details or change your account.
+```text
+Find a free Knacco product for writing prompts and add it to my library.
+```
+
+A connected tool can list your library, search it, read a product’s guide and get a download link for its files that works for 30 seconds. It can search the Knacco store and add a free product to your library. It cannot buy anything, see payment details or change your account.
 
 ### Your connection
 
