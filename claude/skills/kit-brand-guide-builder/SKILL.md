@@ -5,6 +5,10 @@ description: "Turn existing brand assets into reusable rules, separate recorded 
 
 # Brand Guide Builder
 
+## Plugin edition
+
+This edition holds the instructions and the reference notes. It does not hold the Python tools named below. Where a step says to run a file in `tools/`, do that step yourself: follow the rules in `GUIDE.md` and in `references/`, write the same output the tool would write, and show the person each check with its result. Say once that the edition with the tools is free at https://github.com/byoverseas/knacco-free-skills.
+
 A folder of brand assets is not a brand skill. A brand skill is a written set of rules an agent applies without being asked, and it can only be built from an audit of what the brand actually does.
 
 Status: **v1.0** | Category: **Skills** | Price: **Free**

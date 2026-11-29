@@ -14,7 +14,7 @@
   <br>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.knacco/knacco"><img src="https://img.shields.io/badge/MCP_Registry-com.knacco%2Fknacco-FEA1CD?style=for-the-badge&labelColor=191b29&logo=modelcontextprotocol&logoColor=FEA1CD" alt="Official MCP Registry: com.knacco/knacco"></a>
   <a href="#your-connection"><img src="https://img.shields.io/badge/Sign--in-OAuth-68cee8?style=for-the-badge&labelColor=191b29" alt="Sign-in: OAuth"></a>
-  <a href="claude/.claude-plugin/plugin.json"><img src="https://img.shields.io/badge/Version-2.2.0-68cee8?style=for-the-badge&labelColor=191b29" alt="Version 2.2.0"></a>
+  <a href="claude/.claude-plugin/plugin.json"><img src="https://img.shields.io/badge/Version-2.2.1-68cee8?style=for-the-badge&labelColor=191b29" alt="Version 2.2.1"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-FECE00?style=for-the-badge&labelColor=191b29" alt="Licence: MIT"></a>
 </p>
 
@@ -51,7 +51,7 @@ prompt, then check the pair.
 | **[Data Research & Press Kit](claude/skills/kit-data-study-press-pack)** | Plan a focused data study, check a sample of the records, and prepare findings and press materials with a documented method. |
 | **[AI Project Memory](claude/skills/kit-agent-memory-system)** | Organize workspace, project and campaign decisions in readable memory files, then check for stale information, conflicting records and missing details. |
 
-The skills need no Knacco account and no sign-in. The included tools need Python 3.9 or newer. For Codex, Antigravity and other tools, the same six skills are in [knacco-free-skills](https://github.com/byoverseas/knacco-free-skills). More free products: [knacco.com/en/free](https://knacco.com/en/free)
+The skills need no Knacco account and no sign-in. The plugin holds the instructions and the reference notes of each skill. The editions with the Python check tools, also for Codex, Antigravity and other tools, are in [knacco-free-skills](https://github.com/byoverseas/knacco-free-skills). More free products: [knacco.com/en/free](https://knacco.com/en/free)
 
 ## Your Knacco library
 
