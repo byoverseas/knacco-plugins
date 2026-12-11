@@ -14,7 +14,7 @@
   <br>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.knacco/knacco"><img src="https://img.shields.io/badge/MCP_Registry-com.knacco%2Fknacco-FEA1CD?style=for-the-badge&labelColor=191b29&logo=modelcontextprotocol&logoColor=FEA1CD" alt="Official MCP Registry: com.knacco/knacco"></a>
   <a href="#your-connection"><img src="https://img.shields.io/badge/Sign--in-OAuth-68cee8?style=for-the-badge&labelColor=191b29" alt="Sign-in: OAuth"></a>
-  <a href="claude/.claude-plugin/plugin.json"><img src="https://img.shields.io/badge/Version-2.2.6-68cee8?style=for-the-badge&labelColor=191b29" alt="Version 2.2.6"></a>
+  <a href="claude/.claude-plugin/plugin.json"><img src="https://img.shields.io/badge/Version-2.2.7-68cee8?style=for-the-badge&labelColor=191b29" alt="Version 2.2.7"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-FECE00?style=for-the-badge&labelColor=191b29" alt="Licence: MIT"></a>
 </p>
 

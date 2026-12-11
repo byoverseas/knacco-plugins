@@ -16,7 +16,3 @@ Six free AI skills that work the moment the plugin is installed, with no account
 | **[AI Project Memory](skills/kit-agent-memory-system)** | Organize workspace, project and campaign decisions in readable memory files, then check for stale information, conflicting records and missing details. |
 
 The skills need no Knacco account and no sign-in. The plugin holds the instructions and the reference notes of each skill.
-
-## Your Knacco library
-
-The Knacco connector brings your Knacco library into Claude, and finds free products to add to it. It needs a Knacco account. Add it from its own listing in the Claude directory.
