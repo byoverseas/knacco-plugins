@@ -14,7 +14,7 @@
   <br>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=com.knacco/knacco"><img src="https://img.shields.io/badge/MCP_Registry-com.knacco%2Fknacco-FEA1CD?style=for-the-badge&labelColor=191b29&logo=modelcontextprotocol&logoColor=FEA1CD" alt="Official MCP Registry: com.knacco/knacco"></a>
   <a href="#your-connection"><img src="https://img.shields.io/badge/Sign--in-OAuth-68cee8?style=for-the-badge&labelColor=191b29" alt="Sign-in: OAuth"></a>
-  <a href="claude/.claude-plugin/plugin.json"><img src="https://img.shields.io/badge/Version-2.2.4-68cee8?style=for-the-badge&labelColor=191b29" alt="Version 2.2.4"></a>
+  <a href="claude/.claude-plugin/plugin.json"><img src="https://img.shields.io/badge/Version-2.2.5-68cee8?style=for-the-badge&labelColor=191b29" alt="Version 2.2.5"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-FECE00?style=for-the-badge&labelColor=191b29" alt="Licence: MIT"></a>
 </p>
 
@@ -75,8 +75,6 @@ https://knacco.com/api/v1/agent/mcp
 ```sh
 claude mcp add --transport http knacco https://knacco.com/api/v1/agent/mcp
 ```
-
-The plugin above already includes this connection.
 </details>
 
 <details>
@@ -167,13 +165,13 @@ A connected tool can list your library, search it, read a product’s guide and 
 
 | Folder | Tool |
 | --- | --- |
-| `claude/` | Claude Code plugin: the connector, the six skills (`claude/skills/`) and the start command |
+| `claude/` | Claude Code plugin: the six skills (`claude/skills/`) and the start command |
 | `cursor/` | Cursor plugin |
 | `antigravity/` | Antigravity plugin |
 | `.claude-plugin/marketplace.json` | Claude Code marketplace |
 | `.cursor-plugin/marketplace.json` | Cursor marketplace |
 
-Every plugin connects to the same server. None contains a secret. The six skills are in the Claude Code plugin.
+The Cursor and Antigravity plugins connect to the same server. None contains a secret. The six skills are in the Claude Code plugin.
 
 ## Licence
 

@@ -1,8 +1,8 @@
 {
   "name": "knacco",
   "displayName": "Knacco",
-  "version": "2.2.4",
-  "description": "Six free AI skills that work at once, and your Knacco library in your AI tool: browse, search, read guides and download files.",
+  "version": "2.2.5",
+  "description": "Six free AI skills that work at once, with no account.",
   "author": {
     "name": "Knacco",
     "url": "https://knacco.com"

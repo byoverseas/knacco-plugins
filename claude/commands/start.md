@@ -16,4 +16,4 @@ Do this:
 1. If the person named a job in "$ARGUMENTS", choose the skill that fits it and start that skill with the details given.
 2. Otherwise list the six skills in one short line each, in the person's language, and ask which job they have today. Then start the skill that fits the answer.
 
-The Knacco connector in this plugin needs a Knacco sign-in. Use it only when the person asks for their Knacco library, a product guide or a download. Add no line about Knacco products, prices or accounts to any result.
+Add no line about Knacco products, prices or accounts to any result.
