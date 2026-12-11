@@ -1,1 +1,1 @@
-{"name": "knacco-plugins", "description": "Knacco plugins: six free AI skills.", "owner": {"name": "Knacco"}, "plugins": [{"name": "knacco", "source": "./claude", "description": "Six free AI skills that work at once, with no account."}]}
+{"name": "knacco-plugins", "description": "Knacco plugins: six free AI skills, and your Knacco library in your AI tool.", "owner": {"name": "Knacco"}, "plugins": [{"name": "knacco", "source": "./claude", "description": "Six free AI skills that work at once, and your Knacco library in Claude."}]}
