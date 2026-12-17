@@ -97,7 +97,7 @@ Customize → Connectors → Add custom connector. Paste the server URL and sign
 <details>
 <summary><b>ChatGPT</b></summary>
 
-In ChatGPT on the web, open Plugins, select Add, then Add custom MCP server. Name it Knacco, paste the server URL, choose Create as a plugin and sign in. Then type @Knacco in a new chat. Your ChatGPT plan or workspace must allow custom MCP servers.
+Open the [Knacco plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ae681d6165c819192fa27d74aa78dce) and sign in.
 </details>
 
 <details>
