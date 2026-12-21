@@ -49,13 +49,13 @@ If the provider has a negative-prompt field, move the `Must not appear` list the
 ## File names
 
 ```
-<product>-<scene>-still-<aspect>-v<n>.png
-<product>-<scene>-motion-<aspect>-<duration>s-v<n>.mp4
-<product>-<scene>-brief-v<n>.json
-<product>-<scene>-check-v<n>.json
+<product>-<scene>-still-<aspect>-v<n>
+<product>-<scene>-motion-<aspect>-<duration>s-v<n>
+<product>-<scene>-brief-v<n>
+<product>-<scene>-check-v<n>
 ```
 
-Version every file. A pair without a version is a pair you cannot audit.
+Each file keeps the extension of its format. Version every file. A pair without a version is a pair you cannot audit.
 
 ## Delivery checklist
 

@@ -168,7 +168,7 @@ Read means the asset says it: a hex in a declaration, a family in a `font-family
 
 An illustrative ceramics asset set shows the fourth kind. In that set the ground is declared as `#f6f2ea`. The sampler, reading the pixels of a PNG, returns `#f4f4ec`. The two differ by two levels in two channels, which is inside the checker's tolerance of 6, so nothing fails. A skill built on the sampled value would print a ground that no stylesheet in the folder uses, and the difference would never show up in a check.
 
-A sharper example sits in the same spec. Because the folder holds no file with "reverse" or "mono" in its name, the audit infers the rule "do not place the logo on a dark ground". The folder does contain `mark.svg`, which is a light mark on a dark square and works perfectly on a dark ground. Confirm the inference and the skill refuses a correct placement for the rest of its life. Leave it unconfirmed and the skill ships with a rule nobody agreed to.
+A sharper example sits in the same spec. Because the folder holds no file with "reverse" or "mono" in its name, the audit infers the rule "do not place the logo on a dark ground". The folder does contain a file named `mark`, which is a light mark on a dark square and works perfectly on a dark ground. Confirm the inference and the skill refuses a correct placement for the rest of its life. Leave it unconfirmed and the skill ships with a rule nobody agreed to.
 
 **The confirmation gate.** No rule in the built skill may cite a value that is still unconfirmed. `brand-spec.json` lists every inferred path in `unconfirmed`. To confirm one:
 
